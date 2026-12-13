@@ -21,7 +21,7 @@ operational. All notebooks execute successfully during build.
 
 **Status**: paused (December 2026)
 
-**Where to resume**: start with the first three points of the DAG lecture below. The published lecture calls an estimate "unbiased" that misses the true effect by 54%, so fix that before teaching it again. The rest is wording.
+**Where to resume**: start with the first three points of the DAG lecture below. The published lecture calls an estimate "unbiased" that misses the true effect by 54%, so fix that before teaching it again. The rest is wording, plus one new demo.
 
 ### DAG lecture (`measure-impact/02-directed-acyclic-graphs`)
 
