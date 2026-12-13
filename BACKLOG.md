@@ -19,7 +19,9 @@ operational. All notebooks execute successfully during build.
 
 ## Phase 0 — Polish
 
-**Status**: in-progress
+**Status**: paused (December 2026)
+
+**Where to resume**: start with the first three points of the DAG lecture below. The published lecture calls an estimate "unbiased" that misses the true effect by 54%, so fix that before teaching it again. The rest is wording.
 
 ### DAG lecture (`measure-impact/02-directed-acyclic-graphs`)
 
